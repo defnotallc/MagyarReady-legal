@@ -4,7 +4,7 @@
 **Last Updated:** May 30, 2026  
 **App Name:** MagyarReady  
 **Developer:** Definitely Not A LLC  
-**Contact:** defnota.official@gmail.com
+**Contact:** magyar@defnota.com
 
 ---
 
@@ -177,7 +177,7 @@ We reserve the right to terminate or suspend your access to MagyarReady at any t
 For questions about these Terms of Use:
 
 **Definitely Not A LLC**  
-Email: defnota.official@gmail.com  
+Email: magyar@defnota.com  
 GitHub: https://github.com/defnotallc
 
 ---

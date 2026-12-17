@@ -2,14 +2,14 @@
 
 **App:** MagyarReady — Hungarian Language & Citizenship Prep  
 **Developer:** Definitely Not A LLC  
-**Contact:** defnota.official@gmail.com
+**Contact:** magyar@defnota.com
 
 ---
 
 ## Get Help
 
 For support, feedback, or feature requests:  
-**Email:** defnota.official@gmail.com
+**Email:** magyar@defnota.com
 
 We typically respond within 1–2 business days.
 
@@ -52,7 +52,7 @@ Tap **Go Premium** on any screen showing ads, then tap **Restore Purchase** at t
 Open **iOS Settings → [your name] → Subscriptions → MagyarReady → Cancel Subscription**. Your access continues until the end of the current billing period.
 
 **I was charged but ads are still showing. What do I do?**  
-Force-quit the app and relaunch it. If ads still appear, tap **Go Premium → Restore Purchase**. If the issue persists, contact us at defnota.official@gmail.com with your Apple Order ID.
+Force-quit the app and relaunch it. If ads still appear, tap **Go Premium → Restore Purchase**. If the issue persists, contact us at magyar@defnota.com with your Apple Order ID.
 
 **Can I get a refund?**  
 Refunds are handled by Apple. Visit [reportaproblem.apple.com](https://reportaproblem.apple.com) to request a refund.
@@ -88,6 +88,6 @@ Go to **iOS Settings → Privacy & Security → Tracking** and turn off tracking
 
 ## Contact Us
 
-**Email:** defnota.official@gmail.com  
+**Email:** magyar@defnota.com  
 **GitHub:** https://github.com/defnotallc  
 **Privacy Policy:** https://github.com/defnotallc/MagyarReady-legal/blob/main/privacy-policy.md

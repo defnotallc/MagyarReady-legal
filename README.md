@@ -3,7 +3,7 @@
 Public legal, privacy, and marketing documents for **MagyarReady** — a Hungarian language and citizenship interview preparation app for iOS.
 
 **Developer:** Definitely Not A LLC  
-**Contact:** defnota.official@gmail.com  
+**Contact:** magyar@defnota.com  
 **App Store:** MagyarReady (bundle ID: `com.defnota.LearnHungarian`)  
 **Source Repo:** `defnotallc/learnhungarian` (private)
 

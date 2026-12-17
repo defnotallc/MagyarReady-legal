@@ -4,7 +4,7 @@
 **Last Updated:** December 14, 2026  
 **App Name:** MagyarReady  
 **Developer:** Definitely Not A LLC  
-**Contact:** defnota.official@gmail.com
+**Contact:** magyar@defnota.com
 
 ---
 
@@ -124,7 +124,7 @@ We do not share your personal profile data (name, family, ancestry) with any thi
 
 MagyarReady is designed for adults 17 years of age and older who are preparing for the Hungarian citizenship interview. We do not knowingly collect personal information from children under 13.
 
-If you are a parent or guardian and believe your child has provided personal information through our app, please contact us at defnota.official@gmail.com and we will promptly delete it.
+If you are a parent or guardian and believe your child has provided personal information through our app, please contact us at magyar@defnota.com and we will promptly delete it.
 
 ---
 
@@ -137,7 +137,7 @@ All personal data you enter is accessible and deletable at any time within the a
 You may limit ad tracking by going to **Settings → Privacy & Security → Tracking** on your iOS device. For California residents, you may opt out of the sale of personal information (though we do not sell personal data directly).
 
 **GDPR (European Economic Area / UK):**  
-If you are located in the EEA or UK, you have the right to access, rectify, erase, restrict processing of, and port your personal data. Since all profile data is stored locally on your device, you control it directly. Contact us at defnota.official@gmail.com for any questions.
+If you are located in the EEA or UK, you have the right to access, rectify, erase, restrict processing of, and port your personal data. Since all profile data is stored locally on your device, you control it directly. Contact us at magyar@defnota.com for any questions.
 
 **CCPA (California):**  
 California residents have the right to know what personal information we collect, the right to delete it, and the right to non-discrimination for exercising privacy rights. We do not sell personal information.
@@ -205,7 +205,7 @@ Continued use of MagyarReady after any changes constitutes acceptance of the upd
 If you have questions or concerns about this Privacy Policy or our data practices, please contact:
 
 **Definitely Not A LLC**  
-Email: defnota.official@gmail.com  
+Email: magyar@defnota.com  
 GitHub: https://github.com/defnotallc
 
 ---
