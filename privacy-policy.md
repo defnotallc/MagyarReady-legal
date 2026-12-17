@@ -1,7 +1,7 @@
 # Privacy Policy — MagyarReady
 
 **Effective Date:** May 30, 2026  
-**Last Updated:** September 7, 2026  
+**Last Updated:** December 14, 2026  
 **App Name:** MagyarReady  
 **Developer:** Definitely Not A LLC  
 **Contact:** defnota.official@gmail.com
@@ -31,7 +31,7 @@ When you use the Profile section of MagyarReady, you may enter personal informat
 - Hungarian language level and learning methods
 - Reason for citizenship application
 
-**This information is stored exclusively on your device**, in a file protected by iOS complete file protection (it is encrypted and unreadable while your device is locked). It is never uploaded to our servers or shared with third parties, except as needed to generate content within the app (such as personalized interview answers and Hungarian practice phrases).
+**This information is stored exclusively on your device**, in a file protected by iOS complete file protection (it is encrypted and unreadable while your device is locked). It is never uploaded to our servers or shared with third parties, except as needed to generate content within the app (such as personalized interview answers and Hungarian practice phrases). If your device supports Apple Intelligence, the optional Answer Coach uses Apple's **on-device** Foundation Models to give feedback on practice answers; this runs entirely on your device and the text is not sent to us or to any third party.
 
 ### 1.2 Device Permissions
 
@@ -49,12 +49,12 @@ The pronunciation practice feature can record your voice so you can compare it w
 
 **Google AdMob (Advertising)**
 
-MagyarReady uses Google AdMob to display advertisements. AdMob may collect device identifiers, advertising identifiers (IDFA), device information, and usage data to serve relevant ads and measure ad performance.
+MagyarReady uses Google AdMob to display advertisements (ads are not shown if you purchase Remove Ads). The app asks for your permission through Apple's **App Tracking Transparency** prompt. If you allow tracking, AdMob may use your device's advertising identifier (IDFA), device information, and ad-interaction data to personalize ads and measure ad performance; if you decline, ads are not personalized.
 
 AdMob's data collection is governed by Google's Privacy Policy:  
 https://policies.google.com/privacy
 
-Users in applicable regions will see a consent dialog (powered by Google's User Messaging Platform) before personalized ads are shown. You may opt out of personalized advertising at any time through your device's privacy settings under **Settings → Privacy & Security → Tracking**.
+Users in applicable regions (for example the EEA and UK) will also see a consent form (powered by Google's User Messaging Platform) before personalized ads are shown, and can revisit it in the app where a privacy-options entry is offered. You may change your tracking choice at any time under **Settings → Privacy & Security → Tracking**.
 
 **Apple Analytics and Crash Reporting**
 
@@ -96,9 +96,9 @@ Your profile data — the personal and family information in Section 1.1 — is 
 - **Encrypted by iOS** and unreadable while your device is locked
 - **Deletable** at any time using "Reset All Profile Data" in the Profile tab, or by deleting the app
 
-**What does sync across your devices.** If you are signed in to iCloud, MagyarReady syncs your *study* data through Apple's iCloud key-value storage so your progress follows you between your own devices: flash card progress and review schedule, practice streaks, favourite decks, bookmarks, and any preparation notes you write. This uses **your own iCloud account** — we have no access to it and it never reaches our servers. Note that preparation notes are free text, so avoid putting sensitive details in them if you would rather they stayed on one device. Your profile (Section 1.1) is **not** included in this sync.
+**What does sync across your devices.** If you are signed in to iCloud, MagyarReady syncs your *study* data through Apple's iCloud key-value storage so your progress follows you between your own devices: flash card progress and review schedule, practice streaks, favourite decks, bookmarks, and any preparation notes you write. This uses **your own iCloud account** — we have no access to it and it never reaches our servers. Note that preparation notes are free text, so avoid putting sensitive details in them if you would rather they stayed on one device. Using "Reset all progress" in the app is also synced to your other devices. Your profile (Section 1.1) is **not** included in this sync.
 
-**Network activity.** MagyarReady is otherwise offline. The only content request it makes is a periodic read of a small public file containing current exam fees and the names of Hungary's current President and Prime Minister, so that information stays accurate between app updates. This request sends no information about you — no account, no identifier, no profile data.
+**Network activity.** Apart from ads and purchases, MagyarReady is offline. The only content request it makes is a read-only fetch, on launch and at most every 7 days, of a small public file (`volatile-values.json`) hosted on GitHub (`raw.githubusercontent.com`) containing current exam fees and the names of Hungary's current President and Prime Minister, so that information stays accurate between app updates. This request sends no information about you — no account, no identifier, no profile data — but, like any web request, it reveals your device's IP address to GitHub, whose practices are described in the GitHub Privacy Statement: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 
 We recommend using a device passcode or Face ID/Touch ID to protect your device.
 
@@ -147,10 +147,10 @@ California residents have the right to know what personal information we collect
 ## 7. Advertising Choices (Google AdMob)
 
 **Personalized Ads:**  
-MagyarReady shows personalized ads by default (subject to your consent where required by law). Personalized ads use your advertising identifier (IDFA) to show ads relevant to your interests.
+MagyarReady shows personalized ads only if you allow tracking in Apple's App Tracking Transparency prompt (and, where required by law, consent in Google's consent form). Personalized ads use your advertising identifier (IDFA) to show ads relevant to your interests.
 
 **Non-Personalized Ads:**  
-You may decline personalized advertising in the consent dialog shown when you first launch the app, or at any time through:
+You may decline tracking in the App Tracking Transparency prompt (and the consent form, where shown), or change your choice at any time through:
 - iOS: **Settings → Privacy & Security → Tracking → Allow Apps to Request to Track** (toggle off)
 - Google: https://adssettings.google.com
 
@@ -174,6 +174,9 @@ MagyarReady does keep a small set of **on-device usage counters** — how often 
 | Google AdMob | Advertising | https://policies.google.com/privacy |
 | Google UMP | Consent management | https://policies.google.com/privacy |
 | Apple App Store | In-app purchases | https://www.apple.com/legal/privacy/ |
+| Apple iCloud | Syncing progress and notes between your devices | https://www.apple.com/legal/privacy/ |
+| Apple Foundation Models (on-device) | Optional Answer Coach feedback | https://www.apple.com/legal/privacy/ |
+| GitHub | Hosts the public exam-fee/officeholder file | https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement |
 | Apple Translation | On-device translation | https://www.apple.com/legal/privacy/ |
 | Amazon Associates | Affiliate links | https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ |
 
